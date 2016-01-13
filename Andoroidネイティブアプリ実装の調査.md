@@ -1,8 +1,8 @@
 1. Android SDKが必要
 2. Android Studioが統合開発環境
- Android SDKを含む、JDK7以上
->http://developer.android.com/intl/ja/sdk/index.html
->他に開発環境があるかは不明
+ Android SDKを含む、JDK7以上`
+  >http://developer.android.com/intl/ja/sdk/index.html`
+  >他に開発環境があるかは不明`
 3. 画面情報はxml
 4. 処理はActivityと呼ばれるjavaプログラム
 5. カード型のインタフェースの作成方法はGUIモードで作る必要がある
@@ -12,10 +12,10 @@
 
 1. iosへの対応ができない
 2. スクリプト言語ではなく、javaでの開発作業となる。
->生産性に影響?
+ >生産性に影響?`
 3. GUIモードでのカード型のインタフェースの実現性については、さらなる調査が必要
->多分実際に作らないとわからない、ハードルが高い
-逆>htmlでカード型のインタフェースができるのであれば、ハードルはかなり下がる
+ >多分実際に作らないとわからない、ハードルが高い`
+ >逆 htmlでカード型のインタフェースができるのであれば、ハードルはかなり下がる`
 
 参考
 
