@@ -26,4 +26,3 @@ http://qiita.com/yu_eguchi/items/b7cf67346c323ffca2c8
 カード型インタフェースの実装方法
 1. html技術で表現できるか
 2. 絵として処理するか
-
