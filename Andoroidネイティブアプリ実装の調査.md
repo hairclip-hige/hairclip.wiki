@@ -2,13 +2,15 @@
 1. Android SDKが必要
 2. Android Studioが統合開発環境
 
+ http://developer.android.com/intl/ja/sdk/index.html
  Android SDKを含む、JDK7以上
-  >http://developer.android.com/intl/ja/sdk/index.html
+ シミュレータを含む
   >他に開発環境があるかは不明
 3. 画面情報はxmlで作成
-4. 処理はActivityと呼ばれるjavaプログラム
-5. カード型のインタフェースの作成方法はGUIモードで作る必要がある
-6. Textモードでは、画面部品は、TextView、Button等htmlのform要素
+4. Gradle Scriptsはビルドから配備までを実施
+5. 処理はActivityと呼ばれるjavaプログラム
+6. カード型のインタフェースの作成方法はGUIモードで作る必要がある
+7. Textモードでは、画面部品は、TextView、Button等htmlのform要素
 
 ***
 
